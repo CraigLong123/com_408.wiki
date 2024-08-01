@@ -1,0 +1,2 @@
+Welcome to the com_408 wiki!
+Looking at the initial version of snake and understanding what to use within python and the pygame library to allow us to create a functioning snake game was key to being able to recreate it and then look to adding additional features that will make the game harder and more rewarding to the player. 

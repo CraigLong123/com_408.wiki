@@ -1,0 +1,1 @@
+snakes speed will increase at 5,10,15 and finally 20 will become very fast and add a new dimension to the game
